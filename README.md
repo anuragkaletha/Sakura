@@ -7,6 +7,11 @@ Highlight any complex text in your browser, PDF, or document, press <kbd>Ctrl</k
 
 ---
 
+
+https://github.com/user-attachments/assets/aee891a8-144a-4b23-8677-e65641c85bcc
+
+
+
 ## 💡 Why Instant Simplifier?
 
 Most desktop AI tools rely on heavy stacks like Python, PyTorch, Docker, or Ollama, which require gigabytes of disk space and constantly consume background CPU and RAM.
